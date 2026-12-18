@@ -46,7 +46,7 @@ internal static class ScriptJsonWriter
         }
 
         using var stream = File.Create(path);
-        using var writer = new Utf8JsonWriter(stream);
+        using var writer = new Utf8JsonWriter(stream, new JsonWriterOptions { Indented = true });
         writer.WriteStartObject();
 
         writer.WriteStartArray("ScriptMethod");
