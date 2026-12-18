@@ -1,0 +1,8 @@
+bin/
+obj/
+sdk/
+sdk_raw/
+out/
+out_raw/
+__pycache__/
+*.pyc
