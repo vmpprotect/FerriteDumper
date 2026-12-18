@@ -15,4 +15,6 @@
 
 Those files carry the .NET Foundation MIT license header and are Copyright (c) .NET Foundation and Contributors. Source: https://github.com/dotnet/runtime/tree/v11.0.0
 
-`MetadataTypeHashingAlgorithms.cs` from the same directory was intentionally left out; it pulls in type-system hash helpers that the dumper does not use.
+`MetadataTypeHashingAlgorithms.cs` from the same directory was left out; it pulls in type-system hash helpers that the dumper does not use.
+
+The project references the `Iced` package (Iced.Intel) version 1.22.0 from NuGet for x86-64 disassembly. Iced is MIT licensed: https://github.com/icedland/iced

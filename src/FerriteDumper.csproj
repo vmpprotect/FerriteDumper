@@ -8,4 +8,10 @@
     <NoWarn>CS0169;CS0649;CS0414;CS0162;CS0219;CS8600;CS8601;CS8602;CS8603;CS8604;CS8618;CS8625;SYSLIB0001</NoWarn>
     <Optimize>true</Optimize>
   </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../vendor/dotnet-runtime/*.cs" Link="NativeFormat/%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Iced" Version="1.22.0" />
+  </ItemGroup>
 </Project>
